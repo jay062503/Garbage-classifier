@@ -1,1 +1,1 @@
-# Garbage-classifier
+# garbage-classifier
